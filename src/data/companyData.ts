@@ -52,7 +52,7 @@ export const CONTACT_INFO = {
   heroHeadline: 'Building Technology. Empowering Businesses.',
   founderName: 'Hamza Nawaz',
   founderTitle: 'Founder & Chief Executive Officer (CEO)',
-  email: 'hamzauet141@gmail.com',
+  email: 'kntechnologies.pk@gmail.com',
   whatsappNumber: '+923296469167',
   whatsappDigits: '923296469167',
   phoneNumber: '+923176121509',
