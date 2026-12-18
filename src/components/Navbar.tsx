@@ -14,12 +14,12 @@ const NAV_LINKS = [
 
 export function BrandLogo({ light = true }: { light?: boolean }) {
   return (
-    <a href="#home" className="inline-flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#168BFF] rounded-lg">
+    <a href="#home" className="inline-flex items-center gap-2 sm:gap-2.5 min-w-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#168BFF] rounded-lg">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 64 56"
         fill="none"
-        className="w-11 h-9 shrink-0"
+        className="w-9 h-8 sm:w-11 sm:h-9 shrink-0"
         aria-hidden="true"
       >
         <defs>
@@ -57,11 +57,11 @@ export function BrandLogo({ light = true }: { light?: boolean }) {
         <rect x="54" y="9.5" width="3.5" height="3.5" rx="0.6" fill={light ? '#FFFFFF' : '#071A36'} />
         <rect x="51.5" y="14.5" width="3" height="3" rx="0.5" fill="#168BFF" />
       </svg>
-      <div className="flex flex-col leading-none">
-        <span className={`font-extrabold tracking-tight text-base sm:text-lg ${light ? 'text-white' : 'text-[#071A36]'}`}>
+      <div className="flex flex-col leading-none min-w-0">
+        <span className={`font-extrabold tracking-tight text-sm sm:text-lg whitespace-nowrap ${light ? 'text-white' : 'text-[#071A36]'}`}>
           <span className="text-[#168BFF]">KN</span> TECHNOLOGIES
         </span>
-        <span className={`text-[9.5px] uppercase tracking-widest font-semibold mt-0.5 ${light ? 'text-slate-300' : 'text-slate-600'}`}>
+        <span className={`text-[8.5px] sm:text-[9.5px] uppercase tracking-wider sm:tracking-widest font-semibold mt-0.5 whitespace-nowrap ${light ? 'text-slate-300' : 'text-slate-600'}`}>
           Software &amp; Business Solutions
         </span>
       </div>
@@ -123,7 +123,7 @@ export function Navbar() {
         style={{ transform: `scaleX(${scrollProgress})` }}
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 py-2.5 flex items-center justify-between gap-3">
         <BrandLogo light />
 
         <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-7">
@@ -138,18 +138,20 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <MagneticWrap className="hidden sm:inline-flex">
-            <a
-              href={whatsappQuickUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#168BFF] hover:bg-[#1455C0] text-white text-sm font-semibold transition-colors shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
-            >
-              <MessageCircle className="w-4 h-4" aria-hidden="true" />
-              <span>WhatsApp Founder</span>
-            </a>
-          </MagneticWrap>
+        <div className="flex items-center gap-3 shrink-0">
+          <div className="hidden sm:inline-flex">
+            <MagneticWrap>
+              <a
+                href={whatsappQuickUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#168BFF] hover:bg-[#1455C0] text-white text-sm font-semibold transition-colors shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                <span>WhatsApp Founder</span>
+              </a>
+            </MagneticWrap>
+          </div>
 
           <button
             type="button"
