@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="knGrad" x1="8" y1="48" x2="54" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071A36"/>
+      <stop offset="50%" stop-color="#1455C0"/>
+      <stop offset="100%" stop-color="#168BFF"/>
+    </linearGradient>
+    <linearGradient id="swooshGrad" x1="14" y1="44" x2="52" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#168BFF"/>
+      <stop offset="100%" stop-color="#8EC5FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#071A36"/>
+  <!-- Orbital swoosh -->
+  <path d="M16 18C27 9 43 9 49 17" stroke="url(#swooshGrad)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M14 45C24 51 39 50 47 44" stroke="#168BFF" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Slanted K -->
+  <path d="M14 44L19 20H25L22.5 31L32 20H38.5L27.5 31.5L34.5 44H28L22 33L19.8 44H14Z" fill="url(#knGrad)" stroke="#FFFFFF" stroke-width="0.8"/>
+  <!-- Slanted N -->
+  <path d="M33 44L38 20H43.5L47.5 34L50.5 20H55.5L50.5 44H45L41 30L38 44H33Z" fill="url(#knGrad)" stroke="#FFFFFF" stroke-width="0.8"/>
+  <!-- Digital pixel squares -->
+  <rect x="49" y="11" width="3.5" height="3.5" rx="0.6" fill="#168BFF"/>
+  <rect x="54" y="13" width="3.5" height="3.5" rx="0.6" fill="#8EC5FF"/>
+  <rect x="52" y="18" width="3" height="3" rx="0.5" fill="#168BFF"/>
+</svg>
